@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background-color: #f4f6f9;
+    text-align: center;
+}
+
+.buttons button {
+    padding: 12px;
+    margin: 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+
+.blue { background: blue; }
+.green { background: green; }
+.orange { background: orange; }
+
+.cards {
+    display: flex;
+    justify-content: center;
+}
+.stars span {
+    font-size: 30px;
+    cursor: pointer;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.container {
+    position: relative;
+    z-index: 1;
+}
+<style>
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+</style>
